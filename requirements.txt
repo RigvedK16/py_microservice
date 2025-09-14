@@ -1,0 +1,11 @@
+flask
+flask-cors
+numpy
+opencv-python-headless
+insightface
+scipy
+mediapipe
+python-dotenv
+pymongo
+requests
+onnxruntime
